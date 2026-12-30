@@ -20,6 +20,8 @@ const { usageRouter, usageSpecificationRouter } = require('./APIs/tmf635/tmf635R
 
 const listOfferingExtraGbMobileRoutes = require('./APIs/listOfferingExtraGbMobile/routes/listOfferingExtraGbMobileRoutes');
 
+const listDataTransferAmountsRoutes = require('./APIs/listDataTransferAmounts/routes/listDataTransferAmountsRoutes');
+
 const app = express();
 
 app.use(cors());
@@ -42,6 +44,8 @@ app.use('/tmf-api/usageManagement/v4/usage', usageRouter);
 app.use('/tmf-api/usageManagement/v4/usageSpecification', usageSpecificationRouter);
 
 app.use('/tmf-api/usageManagement/v4/listOfferingExtraGbMobile', listOfferingExtraGbMobileRoutes);
+
+app.use('/tmf-api/usageManagement/v4/listDataTransferAmounts', listDataTransferAmountsRoutes);
 
 app.use(errorHandler);
 
